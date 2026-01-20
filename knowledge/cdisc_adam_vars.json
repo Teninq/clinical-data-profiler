@@ -1,0 +1,413 @@
+{
+  "ADSL": {
+    "domain": "Subject-Level Analysis Dataset",
+    "description": "受试者级别分析数据集",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "SUBJID": {
+        "label": "Subject Identifier",
+        "description": "受试者标识符",
+        "type": "char"
+      },
+      "AGE": {
+        "label": "Age",
+        "description": "年龄",
+        "type": "num"
+      },
+      "SEX": {
+        "label": "Sex",
+        "description": "性别",
+        "type": "char"
+      },
+      "RACE": {
+        "label": "Race",
+        "description": "种族",
+        "type": "char"
+      },
+      "TRT01P": {
+        "label": "Planned Treatment for Period 01",
+        "description": "周期01计划治疗",
+        "type": "char"
+      },
+      "TRT01A": {
+        "label": "Actual Treatment for Period 01",
+        "description": "周期01实际治疗",
+        "type": "char"
+      },
+      "TRT01PN": {
+        "label": "Planned Treatment for Period 01 (N)",
+        "description": "周期01计划治疗编码",
+        "type": "num"
+      },
+      "TRT01AN": {
+        "label": "Actual Treatment for Period 01 (N)",
+        "description": "周期01实际治疗编码",
+        "type": "num"
+      },
+      "TRTSDT": {
+        "label": "Date of First Exposure to Treatment",
+        "description": "首次暴露于治疗的日期",
+        "type": "date"
+      },
+      "TRTEDT": {
+        "label": "Date of Last Exposure to Treatment",
+        "description": "最后暴露于治疗的日期",
+        "type": "date"
+      },
+      "SAFFL": {
+        "label": "Safety Population Flag",
+        "description": "安全性人群标志",
+        "type": "char"
+      },
+      "ITTFL": {
+        "label": "Intent-To-Treat Population Flag",
+        "description": "意向性治疗人群标志",
+        "type": "char"
+      },
+      "EFFFL": {
+        "label": "Efficacy Population Flag",
+        "description": "有效性人群标志",
+        "type": "char"
+      },
+      "COMP24FL": {
+        "label": "Completers of Week 24 Population Flag",
+        "description": "24周完成人群标志",
+        "type": "char"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "SITEID": {
+        "label": "Study Site Identifier",
+        "description": "研究中心标识符",
+        "type": "char"
+      },
+      "COUNTRY": {
+        "label": "Country",
+        "description": "国家",
+        "type": "char"
+      },
+      "AGEGR1": {
+        "label": "Age Group 1",
+        "description": "年龄组1",
+        "type": "char"
+      },
+      "AGEGR1N": {
+        "label": "Age Group 1 (N)",
+        "description": "年龄组1编码",
+        "type": "num"
+      },
+      "RFSTDTC": {
+        "label": "Subject Reference Start Date/Time",
+        "description": "受试者参考开始日期时间",
+        "type": "datetime"
+      },
+      "RFENDTC": {
+        "label": "Subject Reference End Date/Time",
+        "description": "受试者参考结束日期时间",
+        "type": "datetime"
+      }
+    }
+  },
+  "ADAE": {
+    "domain": "Adverse Events Analysis Dataset",
+    "description": "不良事件分析数据集",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "AETERM": {
+        "label": "Reported Term for the Adverse Event",
+        "description": "不良事件术语",
+        "type": "char"
+      },
+      "AEDECOD": {
+        "label": "Dictionary-Derived Term",
+        "description": "标准化术语",
+        "type": "char"
+      },
+      "ASTDT": {
+        "label": "Analysis Start Date",
+        "description": "分析开始日期",
+        "type": "date"
+      },
+      "AENDT": {
+        "label": "Analysis End Date",
+        "description": "分析结束日期",
+        "type": "date"
+      },
+      "ASEV": {
+        "label": "Analysis Severity/Intensity",
+        "description": "分析严重程度",
+        "type": "char"
+      },
+      "ASERN": {
+        "label": "Analysis Serious Event (N)",
+        "description": "分析严重事件编码",
+        "type": "num"
+      },
+      "AERELN": {
+        "label": "Analysis Causality (N)",
+        "description": "分析相关性编码",
+        "type": "num"
+      },
+      "TRTEMFL": {
+        "label": "Treatment Emergent Analysis Flag",
+        "description": "治疗期不良事件标志",
+        "type": "char"
+      },
+      "AOCCFL": {
+        "label": "1st Occurrence Flag",
+        "description": "首次发生标志",
+        "type": "char"
+      },
+      "AOCCSFL": {
+        "label": "1st Occurrence of SOC Flag",
+        "description": "SOC首次发生标志",
+        "type": "char"
+      },
+      "AOCCPFL": {
+        "label": "1st Occurrence of Preferred Term Flag",
+        "description": "PT首次发生标志",
+        "type": "char"
+      },
+      "AOCC01FL": {
+        "label": "1st Occurrence 01 Flag",
+        "description": "首次发生01标志",
+        "type": "char"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "AESEQ": {
+        "label": "Sequence Number",
+        "description": "序列号",
+        "type": "num"
+      },
+      "TRTA": {
+        "label": "Actual Treatment",
+        "description": "实际治疗",
+        "type": "char"
+      },
+      "TRTAN": {
+        "label": "Actual Treatment (N)",
+        "description": "实际治疗编码",
+        "type": "num"
+      },
+      "AEBODSYS": {
+        "label": "Body System or Organ Class",
+        "description": "系统器官分类",
+        "type": "char"
+      },
+      "AESOC": {
+        "label": "Primary System Organ Class",
+        "description": "主要系统器官分类",
+        "type": "char"
+      }
+    }
+  },
+  "ADLB": {
+    "domain": "Laboratory Analysis Dataset",
+    "description": "实验室检查分析数据集",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "PARAMCD": {
+        "label": "Parameter Code",
+        "description": "参数代码",
+        "type": "char"
+      },
+      "PARAM": {
+        "label": "Parameter",
+        "description": "参数",
+        "type": "char"
+      },
+      "AVAL": {
+        "label": "Analysis Value",
+        "description": "分析值",
+        "type": "num"
+      },
+      "AVALC": {
+        "label": "Analysis Value (C)",
+        "description": "分析值字符",
+        "type": "char"
+      },
+      "BASE": {
+        "label": "Baseline Value",
+        "description": "基线值",
+        "type": "num"
+      },
+      "BASEC": {
+        "label": "Baseline Value (C)",
+        "description": "基线值字符",
+        "type": "char"
+      },
+      "CHG": {
+        "label": "Change from Baseline",
+        "description": "基线变化值",
+        "type": "num"
+      },
+      "PCHG": {
+        "label": "Percent Change from Baseline",
+        "description": "基线变化百分比",
+        "type": "num"
+      },
+      "ADT": {
+        "label": "Analysis Date",
+        "description": "分析日期",
+        "type": "date"
+      },
+      "ADTM": {
+        "label": "Analysis Datetime",
+        "description": "分析日期时间",
+        "type": "datetime"
+      },
+      "ADY": {
+        "label": "Analysis Relative Day",
+        "description": "分析相对天",
+        "type": "num"
+      },
+      "AVISITN": {
+        "label": "Analysis Visit (N)",
+        "description": "分析访视编号",
+        "type": "num"
+      },
+      "AVISIT": {
+        "label": "Analysis Visit",
+        "description": "分析访视",
+        "type": "char"
+      },
+      "ABLFL": {
+        "label": "Baseline Record Flag",
+        "description": "基线记录标志",
+        "type": "char"
+      },
+      "ANL01FL": {
+        "label": "Analysis Record Flag 01",
+        "description": "分析记录标志01",
+        "type": "char"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "LBSEQ": {
+        "label": "Sequence Number",
+        "description": "序列号",
+        "type": "num"
+      },
+      "TRTA": {
+        "label": "Actual Treatment",
+        "description": "实际治疗",
+        "type": "char"
+      },
+      "TRTAN": {
+        "label": "Actual Treatment (N)",
+        "description": "实际治疗编码",
+        "type": "num"
+      },
+      "PARCAT1": {
+        "label": "Parameter Category 1",
+        "description": "参数分类1",
+        "type": "char"
+      },
+      "PARCAT1N": {
+        "label": "Parameter Category 1 (N)",
+        "description": "参数分类1编码",
+        "type": "num"
+      }
+    }
+  },
+  "ADTTE": {
+    "domain": "Time-to-Event Analysis Dataset",
+    "description": "生存分析数据集",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "PARAMCD": {
+        "label": "Parameter Code",
+        "description": "参数代码",
+        "type": "char"
+      },
+      "PARAM": {
+        "label": "Parameter",
+        "description": "参数",
+        "type": "char"
+      },
+      "AVAL": {
+        "label": "Analysis Value",
+        "description": "分析值（时间）",
+        "type": "num"
+      },
+      "CNSR": {
+        "label": "Censor",
+        "description": "删失标志",
+        "type": "num"
+      },
+      "STARTDT": {
+        "label": "Time to Event Origin Date",
+        "description": "事件起始日期",
+        "type": "date"
+      },
+      "ADT": {
+        "label": "Analysis Date",
+        "description": "分析日期",
+        "type": "date"
+      },
+      "EVNTDESC": {
+        "label": "Event Description",
+        "description": "事件描述",
+        "type": "char"
+      },
+      "CNSDTDSC": {
+        "label": "Censor Date Description",
+        "description": "删失日期描述",
+        "type": "char"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "TRTA": {
+        "label": "Actual Treatment",
+        "description": "实际治疗",
+        "type": "char"
+      },
+      "TRTAN": {
+        "label": "Actual Treatment (N)",
+        "description": "实际治疗编码",
+        "type": "num"
+      }
+    }
+  }
+}

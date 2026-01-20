@@ -1,0 +1,556 @@
+{
+  "DM": {
+    "domain": "Demographics",
+    "description": "人口学数据",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "SUBJID": {
+        "label": "Subject Identifier",
+        "description": "受试者标识符",
+        "type": "char"
+      },
+      "RFSTDTC": {
+        "label": "Subject Reference Start Date/Time",
+        "description": "受试者参考开始日期时间",
+        "type": "datetime"
+      },
+      "RFENDTC": {
+        "label": "Subject Reference End Date/Time",
+        "description": "受试者参考结束日期时间",
+        "type": "datetime"
+      },
+      "AGE": {
+        "label": "Age",
+        "description": "年龄",
+        "type": "num"
+      },
+      "SEX": {
+        "label": "Sex",
+        "description": "性别",
+        "type": "char"
+      },
+      "RACE": {
+        "label": "Race",
+        "description": "种族",
+        "type": "char"
+      },
+      "ETHNIC": {
+        "label": "Ethnicity",
+        "description": "民族",
+        "type": "char"
+      },
+      "ARM": {
+        "label": "Planned Arm",
+        "description": "计划分组",
+        "type": "char"
+      },
+      "ACTARM": {
+        "label": "Actual Arm",
+        "description": "实际分组",
+        "type": "char"
+      },
+      "ARMCD": {
+        "label": "Planned Arm Code",
+        "description": "计划分组代码",
+        "type": "char"
+      },
+      "ACTARMCD": {
+        "label": "Actual Arm Code",
+        "description": "实际分组代码",
+        "type": "char"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "DOMAIN": {
+        "label": "Domain Abbreviation",
+        "description": "域缩写",
+        "type": "char"
+      },
+      "AGEU": {
+        "label": "Age Unit",
+        "description": "年龄单位",
+        "type": "char"
+      },
+      "COUNTRY": {
+        "label": "Country",
+        "description": "国家",
+        "type": "char"
+      },
+      "SITEID": {
+        "label": "Study Site Identifier",
+        "description": "研究中心标识符",
+        "type": "char"
+      }
+    }
+  },
+  "AE": {
+    "domain": "Adverse Events",
+    "description": "不良事件",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "AETERM": {
+        "label": "Reported Term for the Adverse Event",
+        "description": "不良事件术语",
+        "type": "char"
+      },
+      "AEDECOD": {
+        "label": "Dictionary-Derived Term",
+        "description": "标准化术语",
+        "type": "char"
+      },
+      "AESTDTC": {
+        "label": "Start Date/Time of Adverse Event",
+        "description": "不良事件开始日期时间",
+        "type": "datetime"
+      },
+      "AEENDTC": {
+        "label": "End Date/Time of Adverse Event",
+        "description": "不良事件结束日期时间",
+        "type": "datetime"
+      },
+      "AESEV": {
+        "label": "Severity/Intensity",
+        "description": "严重程度",
+        "type": "char"
+      },
+      "AESER": {
+        "label": "Serious Event",
+        "description": "是否严重不良事件",
+        "type": "char"
+      },
+      "AEREL": {
+        "label": "Causality",
+        "description": "与研究药物的相关性",
+        "type": "char"
+      },
+      "AEACN": {
+        "label": "Action Taken with Study Treatment",
+        "description": "对研究治疗采取的措施",
+        "type": "char"
+      },
+      "AEOUT": {
+        "label": "Outcome of Adverse Event",
+        "description": "不良事件结局",
+        "type": "char"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "DOMAIN": {
+        "label": "Domain Abbreviation",
+        "description": "域缩写",
+        "type": "char"
+      },
+      "AESEQ": {
+        "label": "Sequence Number",
+        "description": "序列号",
+        "type": "num"
+      },
+      "AEBODSYS": {
+        "label": "Body System or Organ Class",
+        "description": "系统器官分类",
+        "type": "char"
+      },
+      "AESOC": {
+        "label": "Primary System Organ Class",
+        "description": "主要系统器官分类",
+        "type": "char"
+      },
+      "AELLT": {
+        "label": "Lowest Level Term",
+        "description": "最低级术语",
+        "type": "char"
+      },
+      "AELLTCD": {
+        "label": "Lowest Level Term Code",
+        "description": "最低级术语代码",
+        "type": "num"
+      },
+      "AEPT": {
+        "label": "Preferred Term",
+        "description": "首选术语",
+        "type": "char"
+      },
+      "AEPTCD": {
+        "label": "Preferred Term Code",
+        "description": "首选术语代码",
+        "type": "num"
+      },
+      "AEHLT": {
+        "label": "High Level Term",
+        "description": "高级术语",
+        "type": "char"
+      },
+      "AEHLTCD": {
+        "label": "High Level Term Code",
+        "description": "高级术语代码",
+        "type": "num"
+      },
+      "AEHLGT": {
+        "label": "High Level Group Term",
+        "description": "高级组术语",
+        "type": "char"
+      },
+      "AEHLGTCD": {
+        "label": "High Level Group Term Code",
+        "description": "高级组术语代码",
+        "type": "num"
+      },
+      "AESOCCD": {
+        "label": "Primary System Organ Class Code",
+        "description": "主要系统器官分类代码",
+        "type": "num"
+      }
+    }
+  },
+  "LB": {
+    "domain": "Laboratory Test Results",
+    "description": "实验室检查结果",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "LBTESTCD": {
+        "label": "Lab Test Short Name",
+        "description": "实验室检查简称代码",
+        "type": "char"
+      },
+      "LBTEST": {
+        "label": "Lab Test Name",
+        "description": "实验室检查名称",
+        "type": "char"
+      },
+      "LBORRES": {
+        "label": "Result or Finding in Original Units",
+        "description": "原始单位结果",
+        "type": "char"
+      },
+      "LBORRESU": {
+        "label": "Original Units",
+        "description": "原始单位",
+        "type": "char"
+      },
+      "LBSTRESC": {
+        "label": "Character Result in Standard Format",
+        "description": "标准格式字符结果",
+        "type": "char"
+      },
+      "LBSTRESN": {
+        "label": "Numeric Result in Standard Units",
+        "description": "标准单位数值结果",
+        "type": "num"
+      },
+      "LBSTRESU": {
+        "label": "Standard Units",
+        "description": "标准单位",
+        "type": "char"
+      },
+      "LBDTC": {
+        "label": "Date/Time of Specimen Collection",
+        "description": "标本采集日期时间",
+        "type": "datetime"
+      },
+      "VISIT": {
+        "label": "Visit Name",
+        "description": "访视名称",
+        "type": "char"
+      },
+      "VISITNUM": {
+        "label": "Visit Number",
+        "description": "访视编号",
+        "type": "num"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "DOMAIN": {
+        "label": "Domain Abbreviation",
+        "description": "域缩写",
+        "type": "char"
+      },
+      "LBSEQ": {
+        "label": "Sequence Number",
+        "description": "序列号",
+        "type": "num"
+      },
+      "LBCAT": {
+        "label": "Category for Lab Test",
+        "description": "实验室检查分类",
+        "type": "char"
+      },
+      "LBSCAT": {
+        "label": "Subcategory for Lab Test",
+        "description": "实验室检查子分类",
+        "type": "char"
+      },
+      "LBSPEC": {
+        "label": "Specimen Type",
+        "description": "标本类型",
+        "type": "char"
+      },
+      "LBMETHOD": {
+        "label": "Method of Test",
+        "description": "检查方法",
+        "type": "char"
+      }
+    }
+  },
+  "VS": {
+    "domain": "Vital Signs",
+    "description": "生命体征",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "VSTESTCD": {
+        "label": "Vital Signs Test Short Name",
+        "description": "生命体征检查简称代码",
+        "type": "char"
+      },
+      "VSTEST": {
+        "label": "Vital Signs Test Name",
+        "description": "生命体征检查名称",
+        "type": "char"
+      },
+      "VSORRES": {
+        "label": "Result in Original Units",
+        "description": "原始单位结果",
+        "type": "char"
+      },
+      "VSORRESU": {
+        "label": "Original Units",
+        "description": "原始单位",
+        "type": "char"
+      },
+      "VSSTRESC": {
+        "label": "Character Result in Standard Format",
+        "description": "标准格式字符结果",
+        "type": "char"
+      },
+      "VSSTRESN": {
+        "label": "Numeric Result in Standard Units",
+        "description": "标准单位数值结果",
+        "type": "num"
+      },
+      "VSSTRESU": {
+        "label": "Standard Units",
+        "description": "标准单位",
+        "type": "char"
+      },
+      "VSDTC": {
+        "label": "Date/Time of Measurements",
+        "description": "测量日期时间",
+        "type": "datetime"
+      },
+      "VISIT": {
+        "label": "Visit Name",
+        "description": "访视名称",
+        "type": "char"
+      },
+      "VISITNUM": {
+        "label": "Visit Number",
+        "description": "访视编号",
+        "type": "num"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "DOMAIN": {
+        "label": "Domain Abbreviation",
+        "description": "域缩写",
+        "type": "char"
+      },
+      "VSSEQ": {
+        "label": "Sequence Number",
+        "description": "序列号",
+        "type": "num"
+      },
+      "VSPOS": {
+        "label": "Vital Signs Position",
+        "description": "体位",
+        "type": "char"
+      },
+      "VSLOC": {
+        "label": "Location of Vital Signs Measurement",
+        "description": "测量部位",
+        "type": "char"
+      }
+    }
+  },
+  "EX": {
+    "domain": "Exposure",
+    "description": "给药/暴露",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "EXTRT": {
+        "label": "Name of Treatment",
+        "description": "治疗名称",
+        "type": "char"
+      },
+      "EXDOSE": {
+        "label": "Dose",
+        "description": "剂量",
+        "type": "num"
+      },
+      "EXDOSU": {
+        "label": "Dose Units",
+        "description": "剂量单位",
+        "type": "char"
+      },
+      "EXDOSFRM": {
+        "label": "Dose Form",
+        "description": "剂型",
+        "type": "char"
+      },
+      "EXDOSFRQ": {
+        "label": "Dosing Frequency",
+        "description": "给药频率",
+        "type": "char"
+      },
+      "EXROUTE": {
+        "label": "Route of Administration",
+        "description": "给药途径",
+        "type": "char"
+      },
+      "EXSTDTC": {
+        "label": "Start Date/Time of Treatment",
+        "description": "治疗开始日期时间",
+        "type": "datetime"
+      },
+      "EXENDTC": {
+        "label": "End Date/Time of Treatment",
+        "description": "治疗结束日期时间",
+        "type": "datetime"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "DOMAIN": {
+        "label": "Domain Abbreviation",
+        "description": "域缩写",
+        "type": "char"
+      },
+      "EXSEQ": {
+        "label": "Sequence Number",
+        "description": "序列号",
+        "type": "num"
+      }
+    }
+  },
+  "CM": {
+    "domain": "Concomitant Medications",
+    "description": "合并用药",
+    "core_variables": {
+      "USUBJID": {
+        "label": "Unique Subject Identifier",
+        "description": "受试者唯一标识符",
+        "type": "char",
+        "is_key": true
+      },
+      "CMTRT": {
+        "label": "Reported Name of Drug",
+        "description": "药物名称",
+        "type": "char"
+      },
+      "CMDECOD": {
+        "label": "Standardized Medication Name",
+        "description": "标准化药物名称",
+        "type": "char"
+      },
+      "CMSTDTC": {
+        "label": "Start Date/Time of Medication",
+        "description": "用药开始日期时间",
+        "type": "datetime"
+      },
+      "CMENDTC": {
+        "label": "End Date/Time of Medication",
+        "description": "用药结束日期时间",
+        "type": "datetime"
+      },
+      "CMDOSE": {
+        "label": "Dose",
+        "description": "剂量",
+        "type": "num"
+      },
+      "CMDOSU": {
+        "label": "Dose Units",
+        "description": "剂量单位",
+        "type": "char"
+      },
+      "CMDOSFRQ": {
+        "label": "Dosing Frequency",
+        "description": "给药频率",
+        "type": "char"
+      },
+      "CMROUTE": {
+        "label": "Route of Administration",
+        "description": "给药途径",
+        "type": "char"
+      },
+      "CMINDC": {
+        "label": "Indication",
+        "description": "适应症",
+        "type": "char"
+      }
+    },
+    "auxiliary_variables": {
+      "STUDYID": {
+        "label": "Study Identifier",
+        "description": "研究标识符",
+        "type": "char"
+      },
+      "DOMAIN": {
+        "label": "Domain Abbreviation",
+        "description": "域缩写",
+        "type": "char"
+      },
+      "CMSEQ": {
+        "label": "Sequence Number",
+        "description": "序列号",
+        "type": "num"
+      }
+    }
+  }
+}

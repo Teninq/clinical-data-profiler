@@ -1,0 +1,19 @@
+{
+  "patterns": [
+    "^_.*",
+    ".*_ID$",
+    ".*CREATED.*",
+    ".*MODIFIED.*",
+    ".*UPDATED.*",
+    ".*AUDIT.*",
+    ".*LOG.*",
+    ".*ROWNUM.*",
+    ".*VERSION.*",
+    "^ROW_.*",
+    ".*TIMESTAMP.*",
+    ".*INSERTDT.*",
+    ".*UPDATEDT.*",
+    ".*METADATA.*"
+  ],
+  "description": "Patterns for identifying system-generated variables that should not be analyzed in detail"
+}
